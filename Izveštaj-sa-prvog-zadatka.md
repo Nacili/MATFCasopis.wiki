@@ -11,6 +11,7 @@
 * Koordinator za rad sa korisničkim interfejsom:
 * Koordinator za pravljenje predloga arhitekture:
 * Koordinator za pravljenje prototipa:
+* Koordinator za komunikaciju sa saradnicima na projektu: Nadežda
 
 ## Sledeće u planu:
 * Napisana je analiza sistema sa pratećim dijagramima
