@@ -6,11 +6,12 @@
 * Podeljena su inicijalna zaduženja
 
 ## Zaduženja:
-* Koordinator podele posla i organizacje:
-* Koordinator modeliranja baze podataka:
-* Koordinator za rad sa korisničkim interfejsom:
-* Koordinator za pravljenje predloga arhitekture:
-* Koordinator za pravljenje prototipa:
+_Inicijalna podela, podložna promenama_
+* Koordinator podele posla i organizacje: Nadežda
+* Koordinator modeliranja baze podataka: Božidar, Nadežda
+* Koordinator za rad sa korisničkim interfejsom: Dimitrije
+* Koordinator za pravljenje predloga arhitekture: Božidar
+* Koordinator za pravljenje prototipa: Dimitrije
 * Koordinator za komunikaciju sa saradnicima na projektu: Nadežda
 
 ## Sledeće u planu:
