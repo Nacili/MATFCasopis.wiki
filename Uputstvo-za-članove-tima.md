@@ -1,8 +1,8 @@
 ## Vizuelna i prostorna organizacija korenog direktorijuma
 * README za osnovne informacije o projektu
-* Diagrams: u njega se smeštaju poddirektorijumi različitih vrsta dijagrama koji sadrže same dijagrame koji su VisualParadigmCE fajlovi (oblika name.vpp.bak_id). Na primer, u "Diagrams" se nalazi direktorijum "Slučajevi upotrebe" koji sadrži sve dijagrame koji su slučajevi upotrebe
-* Documentation: dokumentacija u vidu tex fajlova. Kako budemo radili na projektu, koordinator zadužen za dokumentaciju ovde kači tex fajlove i kada se projekat kompletira, objedinjuje ga u jedan sveobuhvatan tex fajl
-* Screenshots: ovde se kače slike/skice projekta koji je u toku
+* Diagrams: sadrži Visual Paradigm i modelio projekte
+* Documentation: dokumentacija u vidu tex i pdf fajlova. Sadrži glavni .tex/.pdf fajl koji objedinjuje sve manje. Manji .pdf/.tex fajlovi su raspoređeni po direktorijumima u zavisnosti od vrste dijagrama: DTP, BPMN...
+* Screenshots: ovde se kače slike/skice projekta koji je u toku i koji se koriste u dokumentaciji
 * Database: ovde se nalaze svi prateći materijali vezani za modeliranje baze podataka. Kako će koordinator za bazu ovaj deo iskoristiti za projekat iz Projektovanja baza podataka, ostavlja mu se na slobodnu volju kako želi da organizuje sadržaj ovog direktorijuma
 * Architecture: ovde se kače svi prateći materijali vezani za arhitekturu sistema
 * Prototipe: ovde se kače svi prateći materijali vezani za protitip sistema
